@@ -12,6 +12,7 @@ A cozy, book-style digital bullet journal that begins on January 1, 2027.
 - Click-and-hold page reordering from the left contents panel
 - Monthly sleep template with bedtime, wake time, timeline bars, visible scores, and optional automatic score colors
 - Global Edit mode for showing prompts and editing controls, plus a distraction-free Clean mode that hides them
+- Month-aware trackers that automatically use 28, 29, 30, or 31 days as appropriate
 - Mood, habit, book, movie/show, goal, gratitude, checklist, notes, and brain-dump templates
 - Unfinished-task migration to the current daily page
 - Local browser storage, with no account or database required
