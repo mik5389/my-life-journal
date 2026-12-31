@@ -4,9 +4,11 @@ A cozy, book-style digital bullet journal that begins on January 1, 2027.
 
 ## Included
 
-- Dated daily, weekly, and monthly pages
+- Dated daily, Friday–Thursday weekly, and monthly pages
 - Automatic rollover and an archive for previous pages
 - Monthly mood and habit history
+- Fully customizable page titles, headings, prompts, symbols, and tracker categories
+- Reusable five-color tracker for moods, nap lengths, step ranges, energy, pain, or anything else
 - Mood, habit, book, movie/show, goal, gratitude, checklist, notes, and brain-dump templates
 - Unfinished-task migration to the current daily page
 - Local browser storage, with no account or database required
