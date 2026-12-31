@@ -10,6 +10,7 @@ A cozy, book-style digital bullet journal that begins on January 1, 2027.
 - Fully customizable page titles, headings, prompts, symbols, and tracker categories
 - Reusable five-color tracker for moods, nap lengths, step ranges, energy, pain, or anything else
 - Click-and-hold page reordering from the left contents panel
+- Monthly sleep template with bedtime, wake time, timeline bars, visible scores, and optional automatic score colors
 - Mood, habit, book, movie/show, goal, gratitude, checklist, notes, and brain-dump templates
 - Unfinished-task migration to the current daily page
 - Local browser storage, with no account or database required
